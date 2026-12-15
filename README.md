@@ -1,8 +1,3 @@
-<!-- DEVTOWN-BANNER:START -->
-[![My DevTown](https://git-devtown.netlify.app/api/banners/abhirajadhikary06.png?mode=day&v=9321)](https://git-devtown.netlify.app/@abhirajadhikary06)
-<!-- DEVTOWN-BANNER:END -->
-
-
 # Abhiraj Adhikary
 
 Software Engineer focused on **Backend Engineering, Data Engineering, and Distributed Systems**. I build complete data platforms and backend systems, with an interest in the engineering problems behind scalability, reliability, performance, and data-intensive applications.
