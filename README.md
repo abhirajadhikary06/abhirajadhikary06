@@ -24,6 +24,15 @@ Currently engineering at **OBLIQ-in**, working on backend infrastructure, databa
 - Supported Azure deployment, configuration, and release workflows in an Agile environment.
 
 ---
+## Current Working Projects
+
+| Project | Overview |
+|---|---|
+| **[clearlytics](https://github.com/abhirajadhikary06/clearlytics)** | Instant analytics to understand your dataInstant analytics to understand your data. |
+| **[gitchat](https://github.com/abhirajadhikary06/gitchat)** | Find your mates on GitHub/GitLab and chat with them. |
+| **[dot](https://github.com/abhirajadhikary06/dot)** | A fast, modern, offline handwriting notebook for macOS, Windows & Linux. Pen pressure, Excalidraw-style diagrams, PDF annotation, handwriting fonts, and full Xournal++ (.xopp) compatibility. Built with Go + Gio. |
+
+---
 
 ## Selected Projects
 
