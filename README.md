@@ -1,5 +1,7 @@
 # Abhiraj Adhikary
 
+[![gaearon's GitHub contributions](http://localhost:5000/heatmap/gaearon.svg?theme=glassmorphism&type=compact&animate=1)](http://localhost:3000)
+
 Software Engineer focused on **Backend Engineering, Data Engineering, and Distributed Systems**. I build complete data platforms and backend systems, with an interest in the engineering problems behind scalability, reliability, performance, and data-intensive applications.
 
 Currently engineering at **OBLIQ-in**, working on backend infrastructure, database performance, and platform reliability. Previously a Backend Engineering Intern at **Springer Capital**.
