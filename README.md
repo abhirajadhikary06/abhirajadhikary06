@@ -1,6 +1,6 @@
 # Abhiraj Adhikary
 
-[![abhirajadhikary06's GitHub contributions](https://gitch.onrender.com/heatmap/abhirajadhikary06.svg?theme=material&type=compact)](https://gitch.vercel.app)
+<img width="1656" height="384" alt="image" src="https://github.com/user-attachments/assets/5e06b17b-7304-4582-8961-80414d5491a6" />
 
 Software Engineer focused on **Backend Engineering, Data Engineering, and Distributed Systems**. I build complete data platforms and backend systems, with an interest in the engineering problems behind scalability, reliability, performance, and data-intensive applications.
 
